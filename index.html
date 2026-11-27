@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c2d">
+  <title>CvSU Bacoor | Scholarship Portal Preview</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="demo-banner"><span>INTERACTIVE PREVIEW</span> Demo only — sample data, no real accounts or database.</div>
+  <main id="loginScreen" class="login-screen">
+    <section class="login-card">
+      <a class="brand" href="#" aria-label="CvSU Bacoor home">
+        <span class="brand-mark">C</span>
+        <span><strong>CvSU Bacoor</strong><small>Scholarship Portal</small></span>
+      </a>
+      <div class="login-copy">
+        <p class="eyebrow">STUDENT SERVICES</p>
+        <h1>Your scholarship journey, all in one place.</h1>
+        <p>Apply for scholarship opportunities, check your application status, and keep up with announcements.</p>
+      </div>
+      <div class="login-options">
+        <button class="login-choice active" data-role="student">Student portal <span>For applicants and scholars</span></button>
+        <button class="login-choice" data-role="coordinator">Coordinator portal <span>For application reviewers</span></button>
+      </div>
+      <button id="enterDemo" class="button button-green button-wide">Enter demo portal <span aria-hidden="true">→</span></button>
+      <p class="login-note">No password needed. This preview uses fictional sample information.</p>
+    </section>
+    <aside class="login-art">
+      <div class="art-circle"></div>
+      <div class="art-content">
+        <span class="art-cap">✦</span>
+        <p>Learn today.<br><strong>Lead tomorrow.</strong></p>
+        <small>Cavite State University — Bacoor Campus</small>
+      </div>
+      <div class="art-caption">SCHOLARSHIP &amp; MONITORING SYSTEM</div>
+    </aside>
+  </main>
+
+  <div id="portal" class="portal" hidden>
+    <aside class="sidebar">
+      <a class="brand sidebar-brand" href="#" aria-label="CvSU Bacoor portal">
+        <span class="brand-mark">C</span>
+        <span><strong>CvSU Bacoor</strong><small>Scholarship Portal</small></span>
+      </a>
+      <div class="nav-label">MENU</div>
+      <nav id="navigation" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="demo-user"><div id="userAvatar" class="avatar">JM</div><span><strong id="userName">Jamie Mendoza</strong><small id="userRole">Student</small></span></div>
+        <button id="switchRole" class="switch-role">Switch demo role</button>
+      </div>
+    </aside>
+    <section class="main-area">
+      <header class="topbar">
+        <button id="mobileMenu" class="mobile-menu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">CvSU Bacoor <span>/</span> <strong id="pageName">Overview</strong></div>
+        <button class="notification-button" data-view="announcements" aria-label="View announcements">♧ <i></i></button>
+      </header>
+      <main id="content" class="content" tabindex="-1"></main>
+      <footer class="footer">CvSU Bacoor Scholarship &amp; Monitoring System <span>Preview • Fictional sample data</span></footer>
+    </section>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
