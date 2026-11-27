@@ -112,10 +112,10 @@ function renderApplications() {
     ['Decision', 'You will see the decision here when it is available.', '']
   ];
   return `${pageHeading('My Applications', 'Track the progress of your submitted scholarship applications.')}
-    <section class="panel"><div class="panel-head"><h2>Provincial Government Scholarship</h2>${statusBadge(state.applications[0].status)}</div>
-      <div class="application-row"><div><div class="row-title">Application reference</div><div class="row-subtitle">DEMO-2026-001 • Submitted October 18, 2026</div></div><span class="row-subtitle">Academic Year 2026–2027</span></div>
+    ${state.applications.map((application, index) => `<section class="panel" style="margin-bottom:14px"><div class="panel-head"><h2>${application.name}</h2>${statusBadge(application.status)}</div>
+      <div class="application-row"><div><div class="row-title">Application reference</div><div class="row-subtitle">DEMO-2026-${String(index + 1).padStart(3, '0')} • ${application.date}</div></div><span class="row-subtitle">Academic Year 2026–2027</span></div>
       <div class="timeline">${steps.map(([title, detail, cls]) => `<div class="timeline-step ${cls}"><span class="timeline-dot"></span><div><strong>${title}</strong><small>${detail}</small></div></div>`).join('')}</div>
-    </section>${state.submitted ? `<section class="panel" style="margin-top:14px"><div class="panel-head"><h2>Tertiary Education Subsidy (TES)</h2>${statusBadge('Under Review')}</div><div class="application-row"><div><div class="row-title">Application reference</div><div class="row-subtitle">DEMO-2026-002 • Submitted just now</div></div><span class="row-subtitle">Preview session only</span></div></section>` : ''}
+    </section>`).join('')}
     <p class="row-subtitle" style="margin-top:14px">Status changes shown here are for demonstration and are not saved to a database.</p>`;
 }
 
